@@ -1,0 +1,79 @@
+{
+  "execution_utc": "2026-11-30T14:11:15Z to 2026-11-30T14:11:16Z",
+  "code_commit": "450482e13c5bf14f990e087e61dbf5940bbe484e",
+  "entry_point": "python runall.py (default settings.py)",
+  "cost_database_sha256": "6844f54a8e9353c9e69d431f919f03024efe5dd6767194662ad530e63bec3711",
+  "models": [
+    {
+      "name": "26-06-D-STR.ifc",
+      "sha256": "58fbe3d711819bedec0798500b0eb81ef7a44d6cd660d7c9b070c3ca1906ca27"
+    },
+    {
+      "name": "26-09-D-STR.ifc",
+      "sha256": "c017a73a6fae075e1b9231cc1aa576cecf4ae06befacb9576eb637afd354f2ca"
+    },
+    {
+      "name": "B308X.ifc",
+      "sha256": "1ccd27ea118d8f3a3922c8d8b3b7f824e18676d754ccde351600e12451af6220"
+    }
+  ],
+  "cost_status": {
+    "26-06-D-STR": {
+      "groups_without_cost": 18
+    },
+    "26-09-D-STR": {
+      "groups_without_cost": 22
+    }
+  },
+  "limitations": [
+    "Costs include hypothetical Team 41 S13 rates, not verified market quotations.",
+    "Totals cover calculated groups only; unresolved groups remain in Manual review.",
+    "Model matching is based on equivalent properties/quantities, not confirmed reuse."
+  ],
+  "files": [
+    {
+      "path": "model_changes/results/26-06-D-STR/run-20261130T141115Z-gy6_w952/result.json",
+      "sha256": "250ca556ea977cbc7aaacb51e33aa24fbcf7de62cfb8be91f195dbbf418947d4"
+    },
+    {
+      "path": "model_changes/results/26-09-D-STR/run-20261130T141116Z-kvbltb0_/result.json",
+      "sha256": "ce49ae61f3f1c0a2b7da7d369ee2be96baa831548ddc517373b8a29b4da7be31"
+    },
+    {
+      "path": "embodied_carbon/results/26-06-D-STR/run-20261130T141115Z-0q9f05s0/result.json",
+      "sha256": "3935e717093c3c109cb26e3dacbc9bbd7dba9c51b2f688df1cb4d38c12778182"
+    },
+    {
+      "path": "embodied_carbon/results/26-09-D-STR/run-20261130T141116Z-e03zd5gp/result.json",
+      "sha256": "cbb24b1e09ed400f3c16ad252a101622a9555f1516033b62fcb959da3b37ecad"
+    },
+    {
+      "path": "cost_estimate/results/26-06-D-STR/run-20261130T141115Z-bofo7781/result.json",
+      "sha256": "918254622b71e40c46162d62ddc194c8d7186acca4efb3155d1e12c81ec013f9"
+    },
+    {
+      "path": "cost_estimate/results/26-09-D-STR/run-20261130T141116Z-isvuhw2p/result.json",
+      "sha256": "40c1e024bea30bb03e3b2bead4c54a72207afdcf79c68220b2fc0c065d7bf30e"
+    },
+    {
+      "path": "project_report/results/26-06-D-STR/run-20261130T141115Z-4gxu2uwl/result.json",
+      "sha256": "457f97b167241764136307421e35435fc35487a818f1ad669ae79140374f6525"
+    },
+    {
+      "path": "project_report/results/26-09-D-STR/run-20261130T141116Z-nn13ju5k/result.json",
+      "sha256": "79767f4339fc00f1714fc7c318bac123403249d308f6a7b1eedaee4d8849f58a"
+    },
+    {
+      "path": "results/changes_26-06-D-STR.xlsx",
+      "sha256": "8e877c1482ea75e7b93b581fd4bb0cf7a2069734e545420260cb7d1bbe7fa917"
+    },
+    {
+      "path": "results/changes_26-09-D-STR.xlsx",
+      "sha256": "91a441d9be238b1011f5b70aa7de18ffb50858b563bac41ecf6a822eb24a0026"
+    },
+    {
+      "path": "results/project_results.xlsx",
+      "sha256": "0f5cf70c8c678247ffb8a19c387400e9f9f4464e6bb04404630d678a16b556a1"
+    }
+  ]
+}

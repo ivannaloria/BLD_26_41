@@ -73,8 +73,10 @@ category | unit | price_DKK_per_unit | demolition_DKK_per_unit | source | verifi
 ```
 
 All 23 names match the `Factors` categories in Team 42's database, exactly and
-in the same order. All current units are `m3`. The workbook contains 18
-construction and 17 removal reference rates. Unknown rates remain blank; a
+in the same order. All current units are `m3`. The workbook contains 23 construction and 23 removal rates: 18 construction
+and 17 removal reference rates plus 5 construction and 6 removal hypothetical
+Team 41 scenario inputs (S13). These invented values have no market source.
+If future rates are unknown, leave them blank; a
 legitimate numeric zero is not used as a substitute for missing information.
 
 - `Sources`: publisher, URL, locator, original date, how each reference is used.
@@ -112,13 +114,13 @@ The categories requiring prices are:
 | Precast concrete wall 20 cm | Reference estimate | Reference estimate |
 | Precast hollow-core slab 22 cm | Reference estimate | Reference estimate |
 | Precast hollow-core slab 32 cm | Reference estimate | Reference estimate |
-| Reinforcement steel | Unknown — blank | Unknown — blank |
-| Structural steel | Unknown — blank | Unknown — blank |
-| Structural steel welded | Unknown — blank | Unknown — blank |
-| Structural steel hollow section | Unknown — blank | Unknown — blank |
-| Light steel profiles | Unknown — blank | Unknown — blank |
+| Reinforcement steel | Hypothetical S13 | Hypothetical S13 |
+| Structural steel | Hypothetical S13 | Hypothetical S13 |
+| Structural steel welded | Hypothetical S13 | Hypothetical S13 |
+| Structural steel hollow section | Hypothetical S13 | Hypothetical S13 |
+| Light steel profiles | Hypothetical S13 | Hypothetical S13 |
 | Glulam | Reference estimate | Reference estimate |
-| CLT | Reference estimate | Unknown — blank |
+| CLT | Reference estimate | Hypothetical S13 |
 | Solid timber | Reference estimate | Reference estimate |
 | Brick | Reference estimate | Reference estimate |
 | Sand-lime brick | Reference estimate | Reference estimate |
@@ -126,8 +128,12 @@ The categories requiring prices are:
 | Lightweight aggregate block | Reference estimate | Reference estimate |
 | Concrete block | Reference estimate | Reference estimate |
 
-The five steel categories and CLT removal still require applicable Molio items or
-project quotations. After changing `Rate_basis`, recalculate and save the workbook
+The five steel categories and CLT removal now use arbitrary scenario rates
+authorised for this academic demonstration on 2026-11-30. They are marked
+HYPOTHETICAL S13 and verified=no, and are not Molio or supplier quotations.
+Replace them with applicable documented rates before real budgeting.
+Filling the price list does not resolve missing materials, invalid quantities or
+classification conflicts; those groups must still go to Manual review. After changing `Rate_basis`, recalculate and save the workbook
 in Excel/LibreOffice before running Python: pandas/openpyxl read formula caches.
 Do not add extra columns to `Prices`; put source metadata in `Category_notes`.
 

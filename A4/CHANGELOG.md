@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-11-30 — Complete illustrative price scenario
+
+- Filled five steel construction/removal pairs and CLT removal with explicitly
+  hypothetical Team 41 inputs, authorised for the academic demonstration.
+- Added S13 provenance and calculation records; retained verified=no and
+  distinguished invented values from Molio/public references. All 23 categories
+  now have construction and removal rates. These are not market quotations.
+- Updated price documentation. Other teams, code contracts, runner and settings
+  are unchanged. Missing material/quantity problems remain Manual review items.
+
 ## 2026-11-25 — Align Team 41 with the exact shared contract
 
 - Reduced Prices to exactly the six agreed columns; moved extra per-category

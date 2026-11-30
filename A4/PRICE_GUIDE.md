@@ -22,9 +22,9 @@ describes rates excluding VAT and certain site overheads. This is a methodology
 reference, not a source of current project rates: confirm exclusions in the actual
 edition and item selected. Do not automatically apply its allowances to this project.
 
-The workbook now contains 18 construction and 17 removal reference estimates,
+The workbook contains 18 construction and 17 removal reference estimates,
 as explicitly authorised for preliminary analysis. Its `Sources` sheet records
-12 references with direct URLs, locators, dates and limitations. `Rate_basis`
+12 reference records plus S13, an explicit record of hypothetical Team 41 assumptions. `Rate_basis`
 keeps original quoted figures and all VAT, dimensional and index conversions.
 `Category_notes` records the assumptions for each category. `Prices` keeps
 exactly the six shared columns; the original 23 category names are retained.
@@ -43,8 +43,11 @@ blockwork use masonry analogues. VAT exclusion is assumed where the historical
 source is silent. These limitations are recorded per row. All `verified` values
 remain `no`: checking a source does not establish project applicability.
 
-Reinforcement, structural/welded/hollow/light steel and CLT removal remain blank
-because no applicable complete public rate was verified. A material-only quote,
+As of 2026-11-30, reinforcement, structural/welded/hollow/light steel and CLT
+removal have hypothetical Team 41 scenario rates (S13), chosen arbitrarily at
+the user's request. No applicable complete public rate was verified. These
+values are not Danish market evidence and remain verified=no. All 23 categories
+have both price cells filled, but input-data problems may still prevent costing. A material-only quote,
 whole-opening steel budget or complete finished-floor cost is not silently
 substituted for those missing structural rates. Obtain licensed Molio items or
 project quotations before closing these gaps.

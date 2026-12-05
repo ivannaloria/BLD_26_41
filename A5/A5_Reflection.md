@@ -10,8 +10,6 @@ The freedom to choose a use case let us focus on a practical Build question: how
 
 Our [A3 tutorial](../A3/README.md) addressed a beginner need by asking learners to find the same wall in Bonsai and Python and compare its IFC class, Name and GlobalId. Our walkthrough led us to clarify how to locate, frame and verify the wall in Exercise 5. The task gives beginners a way to check that they can connect the visible model with its IFC data.
 
-[Summarise the peer feedback. What worked, where did learners struggle, and did they complete the comparison independently? Note any change made or planned in response.]
-
 Our [A4 cost module](../A4/README.md) partly addressed the A2 use case. It estimates construction and removal costs for grouped structural changes. Calculating the original budget share would also require an agreed floor area for the project budget.
 
 The tool fits [Stage B](https://timmcginley.github.io/41936/Assignments/B.html) for comparing options and [Stage C](https://timmcginley.github.io/41936/Assignments/C.html) for updating the estimate as the chosen design develops. [Stage A](https://timmcginley.github.io/41936/Assignments/A.html) is likely too early for comparable quantities. Use in [Stage D](https://timmcginley.github.io/41936/Assignments/D.html) would require verified quantities, element matches and unit rates.

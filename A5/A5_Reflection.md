@@ -6,7 +6,7 @@ Group 41 · Build · OpenBIM Analyst
 
 The freedom to choose a use case let us focus on a practical Build question: how much would structural changes cost? In [A2](../A2/README.md), we scoped the estimate around columns, model quantities and external unit rates. Blender/Bonsai made the IFC elements visible, while Python and IfcOpenShell in Jupyter let us query the same elements and compare their identifiers.
 
-## Group feedback on A3 and assessment of A4
+## Group feedback
 
 Our [A3 tutorial](../A3/README.md) addressed a beginner need by asking learners to find the same wall in Bonsai and Python and compare its IFC class, Name and GlobalId. Our walkthrough led us to clarify how to locate, frame and verify the wall in Exercise 5. The task gives beginners a way to check that they can connect the visible model with its IFC data.
 
